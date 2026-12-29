@@ -1,7 +1,7 @@
 # Saurabh Sharma
 ### Senior Software Engineer | Backend & Full-Stack Engineering | Node.js · TypeScript · AWS
 
-I build backend platforms, APIs and full-stack applications with a focus on maintainable architecture, cloud engineering and reliable delivery. I combine hands-on development with technical leadership, mentoring and collaboration across distributed teams.
+I build backend platforms, APIs and full-stack applications with a focus on maintainable architecture, cloud engineering and reliable delivery. I bring **13 years of software engineering experience**, combining hands-on development with technical leadership, mentoring and collaboration across distributed teams.
 
 **Core focus:** Node.js · TypeScript · NestJS · React · Next.js · PostgreSQL · MongoDB · AWS · Distributed Systems · DDD · Hexagonal Architecture
 
@@ -38,7 +38,7 @@ I build backend platforms, APIs and full-stack applications with a focus on main
 - **UKRI Funding Service — Kerv Digital / FornaxTech:** Led an India-based engineering team and delivered the Award Management module to production within the agreed timeline. Worked with UK stakeholders and used a stack including Next.js, React, TypeScript, PostgreSQL, AWS and Docker. Applied DDD and Hexagonal Architecture.
 - **Verizon NTT — Radiant Digital:** Worked on telecom infrastructure and FCC-related workflows; contributed to Node.js/NestJS backend systems and React applications, and supported Node.js chapter-level engineering practices.
 - **SSENSE — Clarion Technologies:** Built brand API integrations and SKU/product-data workflows for the marketplace, including integrations involving Gucci.
-- **Cloud engineering:** Contributed to AWS optimisation initiatives at SmartData and Praesidium.
+- **Cloud optimisation:** Reduced AWS infrastructure costs by up to 50% through resource and service optimisation at SmartData and Praesidium (2017–2021).
 
 Professional client work is summarised here for context. This GitHub profile contains personal repositories and learning projects, not proprietary client source code.
 
